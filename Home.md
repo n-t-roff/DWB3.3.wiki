@@ -1,1 +1,2 @@
-Welcome to the DWB3.3 wiki!
+* [nroff](https://github.com/n-t-roff/DWB3.3/wiki/nroff) gives some notes for use of the formatter inside a text terminal
+* [Porting status](https://github.com/n-t-roff/DWB3.3/wiki/Porting-status) lists the yet tested vs. untested components
