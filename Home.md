@@ -1,4 +1,4 @@
-# Note on using nroff for displaying man pages
+### Note on using nroff for displaying man pages
 
 The default output device of nroff is a TELETYPE Model 37.
 If that output is piped to `more`(1) or `less`(1) some control codes can't
